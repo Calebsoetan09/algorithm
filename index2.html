@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <title>Javascript 2</title>
+    <script>
+        let name="Toluwanimi";
+
+        if(name!=="") {
+            //THEN
+            console.log("name has been provided");
+        }
+        else if(name==="") {
+            //THEN
+            console.error("name has not been entered");
+        }
+
+        let age="16";
+
+        if(age!=="") {
+            //THEN
+            console.log("age has been provided");
+        }
+        else if(age==="") {
+            //THEN
+            console.error("age has not been entered");
+        }
+
+        let profession= "student";
+
+        if(profession!=="student") {
+            //THEN
+            console.log("profession has not been entered");
+        }
+        else if(profession==="student") {
+            //THEN
+            console.error("profession has been provided");
+        }
+
+        let first_name="Toluwanimi";
+        let last_name="Soetan";
+        let country="Nigeria";
+
+        console.log("My Name is " + first_name + " " + last_name + " from " + country);
+
+        let num1= 20;
+        let num2= 5;
+
+        console.log("The sum is: " + (num1 + num2));
+        console.log("The difference is: " + (num1 - num2));
+        console.log("The product is: "+ (num1 * num2));
+        console.log("The quotient is: " + (num1 / num2));
+
+        let x= 10;
+        let y = "10";
+
+        console.log(x == y); //true , it is of the same value but different data type so it is equal
+        console.log(x === y); //false , it is of the same value but different data type so it is not strictly equal making it false
+        console.log(x !== y); //true , it is not strictly equal because of different data type
+
+        // x === y returns false
+
+        let username= "john_23"
+
+        if (username!== " " && username.length > 5) {
+            console.log("username is valid")
+        }
+
+        if (username=== " " && username.length < 5) {
+            console.log("username is invalid")
+        }
+
+        let email="test@gmail.com";
+        let password="test12345";
+
+        if (email !==" " && password !==" ") {
+            console.log("login successful");
+        } 
+        else {
+            console.log("Email or Password missing")
+        }
+
+        let operator= "addition";
+        let a = 5;
+        let b = 10;
+
+        if (operator=== "addition") {
+            console.log("The sum is: " + (a + b));
+        } 
+        else if (operator=== "subtraction") {
+            console.log("The difference is: " + (a - b));
+        } 
+        else if (operator=== "multiplication") {
+            console.log("The product is: " + (a * b));
+        }
+        else {
+            console.log("Invalid operator");
+        }
+
+        function greet_user(username_parameters) {
+            console.log("Welcome " + username_parameters);
+        }
+
+        greet_user(Toluwanimi_09) {
+            console.log("Welcome Toluwanimi_09");
+        }
+    </script>
+</body>
+</html>

@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        // array of companies - array of objects
+        const companies = [
+            { name: "Company One", category: "Finance", start: 1981, end: 2003 },
+            { name: "Company Two", category: "Retail", start: 1992, end: 2008 },
+            { name: "Company Three", category: "Auto", start: 1999, end: 2007 },
+            { name: "Company Four", category: "Retail", start: 1989, end: 2010 },
+            { name: "Company Five", category: "Technology", start: 2009, end: 2014 },
+            { name: "Company Six", category: "Finance", start: 1987, end: 2010 },
+            { name: "Company Seven", category: "Auto", start: 1986, end: 1996 },
+            { name: "Company Eight", category: "Technology", start: 2011, end: 2016 },
+            { name: "Company Nine", category: "Retail", start: 1981, end: 1989 }
+        ];
+        
+        for (let start = 0; start < companies.length; start++) {
+            console.log(companies[start].name + " - " + companies[start].category);
+        }
+        
+        
+        for (let start = 0; start < companies.length; start++) {
+            if (companies[start].start< 1990) {
+            console.log(companies[start].name + " - " + companies[start].category)
+            }
+        }
+
+        for (let start = 0; start < companies.length; start++) {
+            if (companies[start].end - companies[start].start>10) {
+            console.log(companies[start].name + " - " + companies[start].category)
+            }
+        }
+
+        for (let start = 0; start < companies.length; start++) {
+            if(companies[start].category==="Technology") {
+                console.log(companies[start].name + "-" + companies[start].category)
+            }
+        }
+
+        for (let start = 0; start < companies.length; start++) {
+            if(companies[start].end>2005) {
+                console.log(companies[start].name + "-" + companies[start].category)
+            }
+        }
+
+        for (let start = 0; start < companies.length; start++) {
+            if(companies[start].start>=1980 && companies[start].start<1990) {
+                console.log(companies[start].name + "-" + companies[start].category)
+            }
+        }
+
+        for (let start = 0; start < companies.length; start++) {
+            if(companies[start].end - companies[start].start<5) {
+                console.log(companies[start].name + "-" + companies[start].category)
+            }
+        }
+
+        for (let start = 0; start < companies.length; start++) {
+            if(companies[start].start<1990 && companies[start].category==="Retail") {
+                console.log(companies[start].name + "-" + companies[start].category)
+            }
+        }
+
+        for (let start = 0; start < companies.length; start++) {
+            if(companies[start].end>2000 && companies[start].category==="Finance") {
+                console.log(companies[start].name + "-" + companies[start].category)
+            }
+        }
+
+        for (let start = 0; start < companies.length; start++) {
+            if(companies[start].end - companies[start].start>5 && companies[start].category==="Auto") {
+                console.log(companies[start].name + "-" + companies[start].category)
+            }
+        }
+
+        for (let start = 0; start < companies.length; start++) {
+            if(companies[start].end> 2010 && companies[start].category==="Technology") {
+                console.log(companies[start].name + "-" + companies[start].category)
+            }
+        }
+
+        for (let start = 0; start < companies.length; start++) {
+            if(companies[start].start <2000 && companies[start].category==="Retail") {
+                console.log(companies[start].name + "-" + companies[start].category)
+            }
+        }
+
+        for (let start = 0; start < companies.length; start++) {
+            if(companies[start].start>=1980 && companies[start].start<1990 && companies[start].category==="Finance") {
+                console.log(companies[start].name + "-" + companies[start].category)
+            }
+        }
+
+        for (let start = 0; start < companies.length; start++) {
+            if(companies[start].end>=1990 && companies[start].end<2000 && companies[start].category==="Auto") {
+                console.log(companies[start].name + "-" + companies[start].category)
+            }
+        }
+
+        for (let start = 0; start < companies.length; start++) {
+            if(companies[start].end-companies[start].start>3 && companies[start].category==="Technology") {
+                console.log(companies[start].name + "-" + companies[start].category)
+            }
+        }
+
+        for (let start = 0; start < companies.length; start++) {
+            if(companies[start].start>1990 && companies[start].category==="Retail") {
+                console.log(companies[start].name + "-" + companies[start].category)
+            }
+        }
+
+        for (let start = 0; start < companies.length; start++) {
+            if(companies[start].end<2010 && companies[start].category==="Finance") {
+                console.log(companies[start].name + "-" + companies[start].category)
+            }
+        }
+
+        for (let start = 0; start < companies.length; start++) {
+            if(companies[start].start>=1980 && companies[start].start<1990 && companies[start].category==="Auto") {
+                console.log(companies[start].name + "-" + companies[start].category)
+            }
+        }
+
+        for (let start = 0; start < companies.length; start++) {
+            if(companies[start].end>=2010 && companies[start].end<2020 && companies[start].category==="Technology") {
+                console.log(companies[start].name + "-" + companies[start].category)
+            }
+        }
+
+        for (let start = 0; start < companies.length; start++) {
+            if(companies[start].end - companies[start].start<10 && companies[start].category==="Finance") {
+                console.log(companies[start].name + "-" + companies[start].category)
+            }
+        }
+
+        for (let start = 0; start < companies.length; start++) {
+            if(companies[start].start>1985 && companies[start].category==="Finance") {
+                console.log(companies[start].name + "-" + companies[start].category)
+            }
+        }
+
+        for (let start = 0; start < companies.length; start++) {
+            if(companies[start].end<2000 && companies[start].category==="Auto") {
+                console.log(companies[start].name + "-" + companies[start].category)
+            }
+        }
+
+        for (let start = 0; start < companies.length; start++) {
+            if(companies[start].start>=2000 && companies[start].start<2010 && companies[start].category==="Technology") {
+                console.log(companies[start].name + "-" + companies[start].category)
+            }
+        }
+
+        for (let start = 0; start < companies.length; start++) {
+            if (companies[start].end>=1990 && companies[start].end<2000 && companies[start].category==="Retail") {
+                console.log(companies[start].name + "-" + companies[start].category)
+            }
+        }
+
+        for (let start = 0; start < companies.length; start++) {
+            if(companies[start].end-companies[start].start>15 && companies[start].category==="Finance") {
+                console.log(companies[start].name + "-" + companies[start].category)
+            }
+        }
+
+        for (let start = 0; start < companies.length; start++) {
+            if(companies[start].start>1980 && companies[start].category==="Auto") {
+                console.log(companies[start].name + "-" + companies[start].category)
+            }
+        }
+
+        for (let start = 0; start < companies.length; start++) {
+            if(companies[start].end!=="" && companies[start].category==="Technology") {
+                console.log(companies[start].name + "-" + companies[start].category)
+            }
+        }
+
+        for (let start = 0; start < companies.length; start++) {
+            if(companies[start].start<1995 && companies[start].category==="Retail") {
+                console.log(companies[start].name + "-" + companies[start].category)
+            }
+        }
+
+        for (let start = 0; start < companies.length; start++) {
+            if(companies[start].end>2005 && companies[start].category==="Finance") {
+                console.log(companies[start].name + "-" + companies[start].category)
+            }
+        }
+
+        for (let start = 0; start < companies.length; start++) {
+            if(companies[start].end-companies[start].start<8 && companies[start].category==="Auto") {
+                console.log(companies[start].name + "-" + companies[start].category)
+            }
+        }
+
+        for (let start = 0; start < companies.length; start++) {
+            if(companies[start].start>=2010 && companies[start].start<2020 && companies[start].category==="Technology") {
+                console.log(companies[start].name + "-" + companies[start].category)
+            }
+
+        }
+
+        for (let start = 0; start < companies.length; start++) {
+            if(companies[start].end<2010 && companies[start].category==="Retail") {
+                console.log(companies[start].name + "-" + companies[start].category)
+            }
+        }
+
+        for (let start = 0; start < companies.length; start++) {
+            if(companies[start].start>=1990 && companies[start].start<2000 && companies[start].category==="Finance") {
+                console.log(companies[start].name + "-" + companies[start].category)
+            }
+        }
+
+        for (let start = 0; start < companies.length; start++) {
+            if(companies[start].end>=2000 && companies[start].end<2010 && companies[start].category==="Auto") {
+                console.log(companies[start].name + "-" + companies[start].category)
+            }
+        }
+
+        for (let start = 0; start < companies.length; start++) {
+            if(companies[start].end-companies[start].start>5 && companies[start].category==="Technology") {
+                console.log(companies[start].name + "-" + companies[start].category)
+            }
+        }
+
+        for (let start = 0; start < companies.length; start++) {
+            if(companies[start].start<1985 && companies[start].category==="Retail") {
+                console.log(companies[start].name + "-" + companies[start].category)
+            }
+        }
+
+        for (let start = 0; start < companies.length; start++) {
+            if(companies[start].end>2000 && companies[start].category==="Finance") {
+                console.log(companies[start].name + "-" + companies[start].category)
+            }
+        }
+
+        for (let start = 0; start < companies.length; start++) {
+            if(companies[start].end>=1990 && companies[start].end<2000 && companies[start].category==="Auto") {
+                console.log(companies[start].name + "-" + companies[start].category)
+            }
+        }
+
+        for (let start = 0; start < companies.length; start++) {
+            if(companies[start].end>=2020 && companies[start].end<2030 && companies[start].category==="Technology") {
+                console.log(companies[start].name + "-" + companies[start].category)
+            }
+        }
+
+        for (let start = 0; start < companies.length; start++) {
+            if(companies[start].end-companies[start]<7 && companies[start].category==="Retail") {
+                console.log(companies[start].name + "-" + companies[start].category)
+            }
+        }
+
+    </script>
+</body>
+</html>
